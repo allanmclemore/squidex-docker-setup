@@ -1,0 +1,14 @@
+# Docker volumes and data
+mongo-data/
+squidex-assets/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
